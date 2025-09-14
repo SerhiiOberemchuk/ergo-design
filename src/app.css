@@ -1,3 +1,22 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/forms';
 @plugin '@tailwindcss/typography';
+@import '@fontsource-variable/exo';
+@import '@fontsource/ibm-plex-serif';
+@import '@fontsource/lato';
+@layer base {
+	:root {
+		--white: #fff;
+		--black: #000;
+		--grey: #c9c6c6;
+		--blue: #1e3986;
+		--grey-medium: #626262;
+		--red: #9e0000;
+		--font-family: 'Exo Variable', sans-serif;
+		--second-family: 'IBM Plex Serif', sans-serif;
+		--third-family: 'Lato', sans-serif;
+	}
+	body {
+		font-family: var(--font-family);
+	}
+}
