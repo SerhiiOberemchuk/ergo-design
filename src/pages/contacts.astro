@@ -1,0 +1,54 @@
+---
+import Footer from "@/components/Footer.astro";
+import Header from "@/components/Header.astro";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import { site } from "@/data/site";
+---
+
+<BaseLayout
+  title="Контакти MATTONE | Обговорити проєкт"
+  description="Звʼяжіться з MATTONE для обговорення приватної резиденції, клубного будинку або преміального fit-out проєкту."
+  path="/contacts"
+>
+  <Header />
+  <main class="shell">
+    <section class="page-hero">
+      <p class="eyebrow">Контакти</p>
+      <h1 class="page-title">Почнемо з розмови про ваш обʼєкт.</h1>
+      <p class="page-copy">
+        Найкращий старт для роботи з MATTONE це короткий бриф із контекстом,
+        бажаним форматом обʼєкта та горизонтом реалізації.
+      </p>
+    </section>
+
+    <section>
+      <div class="contact-grid">
+        <div class="contact-stack">
+          <a class="contact-item" href={`mailto:${site.email}`}>
+            <span class="eyebrow">Email</span>
+            <strong>{site.email}</strong>
+          </a>
+          <a class="contact-item" href="tel:+380675552020">
+            <span class="eyebrow">Телефон</span>
+            <strong>{site.phone}</strong>
+          </a>
+          <div class="contact-item">
+            <span class="eyebrow">Географія</span>
+            <strong>{site.address}</strong>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <form>
+            <input type="text" placeholder="Ваше імʼя" />
+            <input type="text" placeholder="Компанія або роль" />
+            <input type="email" placeholder="Email" />
+            <textarea placeholder="Розкажіть про ваш запит"></textarea>
+            <button class="button" type="button">Надіслати бриф</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

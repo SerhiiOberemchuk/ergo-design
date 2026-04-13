@@ -1,0 +1,27 @@
+---
+import { nav } from '@/data/site';
+
+const pathname = Astro.url.pathname;
+---
+
+<header class="site-header">
+	<div class="shell nav-wrap">
+		<a class="brand" href="/">
+			<span class="brand-mark">M</span>
+			<span>
+				<strong>MATTONE</strong>
+				<small>Premium Construction</small>
+			</span>
+		</a>
+
+		<nav class="nav">
+			{nav.map((item) => (
+				<a class={pathname === item.href ? 'active' : ''} href={item.href}>
+					{item.label}
+				</a>
+			))}
+		</nav>
+
+		<a class="cta-link" href="/contacts">Обговорити проєкт</a>
+	</div>
+</header>

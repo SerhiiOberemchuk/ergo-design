@@ -1,0 +1,9 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0F0F10"/>
+  <circle cx="938" cy="94" r="260" fill="#A85A30" fill-opacity="0.18"/>
+  <circle cx="177" cy="565" r="210" fill="#E5DACA" fill-opacity="0.06"/>
+  <path d="M134 446L239 131H304L409 446H353.875L329.2 368.3H213.8L189.125 446H134ZM227.825 319H312.875L270.35 179.4L227.825 319Z" fill="#E5DACA"/>
+  <path d="M474 132H599.5C665.9 132 703 171.1 703 227.2C703 267.9 681.3 297.2 641.2 311.6L710.4 446H649.45L590.4 324.5H531.2V446H474V132ZM531.2 182.1V278.6H593.2C630.3 278.6 645.8 260.2 645.8 230.1C645.8 200.5 630.3 182.1 593.2 182.1H531.2Z" fill="#A85A30"/>
+  <text x="760" y="320" fill="#E5DACA" font-family="Georgia, serif" font-size="86" letter-spacing="-2">MATTONE</text>
+  <text x="764" y="375" fill="#BBAE9A" font-family="Arial, sans-serif" font-size="24" letter-spacing="8">PREMIUM CONSTRUCTION</text>
+</svg>

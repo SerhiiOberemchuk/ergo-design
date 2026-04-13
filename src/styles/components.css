@@ -1,0 +1,298 @@
+.brand {
+	display: inline-flex;
+	align-items: center;
+	gap: 14px;
+}
+
+.brand strong {
+	display: block;
+	font-size: 1rem;
+	font-weight: 500;
+	letter-spacing: 0.34em;
+}
+
+.brand small {
+	display: block;
+	margin-top: 2px;
+	font-size: 0.65rem;
+	letter-spacing: 0.28em;
+	text-transform: uppercase;
+	color: var(--soft);
+}
+
+.brand-mark {
+	width: 46px;
+	height: 46px;
+	display: grid;
+	place-items: center;
+	border: 1px solid rgba(244, 232, 220, 0.2);
+	border-radius: 16px;
+	font-family: var(--font-display);
+	font-size: 1rem;
+	color: var(--accent-bright);
+	background:
+		radial-gradient(circle at 30% 30%, rgba(216, 163, 127, 0.14), transparent 60%),
+		rgba(255, 255, 255, 0.03);
+}
+
+.nav {
+	display: flex;
+	justify-content: center;
+	gap: 30px;
+}
+
+.nav a {
+	position: relative;
+	color: var(--soft);
+	transition: color 0.25s ease;
+}
+
+.nav a::after {
+	content: '';
+	position: absolute;
+	left: 0;
+	bottom: -10px;
+	width: 100%;
+	height: 1px;
+	background: linear-gradient(90deg, transparent, var(--accent-bright), transparent);
+	transform: scaleX(0);
+	transform-origin: center;
+	transition: transform 0.28s ease;
+}
+
+.nav a:hover,
+.nav a.active {
+	color: var(--text);
+}
+
+.nav a:hover::after,
+.nav a.active::after {
+	transform: scaleX(1);
+}
+
+.cta-link,
+.button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 15px 24px;
+	border-radius: 12px;
+	border: 1px solid rgba(164, 91, 51, 0.7);
+	background: linear-gradient(180deg, rgba(176, 103, 62, 0.98), rgba(111, 52, 24, 1));
+	color: #f9f1e8;
+	box-shadow:
+		inset 0 1px 0 rgba(255, 255, 255, 0.12),
+		0 10px 24px rgba(111, 52, 24, 0.18);
+	transition:
+		transform 0.24s ease,
+		box-shadow 0.24s ease,
+		border-color 0.24s ease;
+}
+
+.button.secondary {
+	background: transparent;
+	border-color: rgba(244, 232, 220, 0.26);
+	color: var(--muted);
+	box-shadow: none;
+}
+
+.cta-link:hover,
+.button:hover {
+	transform: translateY(-2px);
+	box-shadow:
+		0 18px 38px rgba(111, 52, 24, 0.28),
+		inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+.hero-card,
+.card,
+.project-card,
+.testimonial,
+.contact-form,
+.signature-panel,
+.float-card {
+	background:
+		linear-gradient(180deg, rgba(255, 248, 240, 0.035), rgba(255, 248, 240, 0.015)),
+		rgba(255, 255, 255, 0.008);
+	border: 1px solid var(--line);
+	box-shadow: var(--shadow);
+}
+
+.card,
+.project-card,
+.testimonial,
+.contact-form {
+	padding: 30px;
+	border-radius: 18px;
+}
+
+.card {
+	transition:
+		transform 0.28s ease,
+		border-color 0.28s ease,
+		background 0.28s ease;
+}
+
+.card:hover {
+	transform: translateY(-6px);
+	border-color: rgba(216, 163, 127, 0.24);
+	background:
+		linear-gradient(180deg, rgba(255, 248, 240, 0.06), rgba(255, 248, 240, 0.03)),
+		rgba(255, 255, 255, 0.015);
+}
+
+.card h3,
+.project-card h3,
+.signature-panel h3,
+.feature-block h2 {
+	margin: 0;
+	font-size: clamp(1.9rem, 2.1vw, 2.7rem);
+	font-weight: 500;
+	line-height: 0.92;
+	letter-spacing: -0.038em;
+}
+
+.project-card {
+	position: relative;
+	overflow: hidden;
+	min-height: 390px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.project-card::before {
+	content: '';
+	position: absolute;
+	inset: 0;
+	background:
+		radial-gradient(circle at top right, rgba(164, 91, 51, 0.24), transparent 36%),
+		linear-gradient(180deg, transparent 50%, rgba(255, 255, 255, 0.02));
+	pointer-events: none;
+	transition: transform 0.45s ease;
+}
+
+.project-card:hover::before {
+	transform: scale(1.08);
+}
+
+.project-card > * {
+	position: relative;
+}
+
+.project-meta {
+	display: flex;
+	justify-content: space-between;
+	gap: 12px;
+	color: var(--soft);
+}
+
+.project-size {
+	color: var(--accent-bright);
+}
+
+.process-item {
+	display: grid;
+	grid-template-columns: 130px 1fr;
+	gap: 18px;
+	padding: 26px 28px;
+	border-radius: 18px;
+	border: 1px solid var(--line);
+	background:
+		linear-gradient(180deg, rgba(255, 248, 240, 0.03), rgba(255, 248, 240, 0.018)),
+		rgba(255, 255, 255, 0.01);
+	transition:
+		transform 0.28s ease,
+		border-color 0.28s ease;
+}
+
+.process-item:hover {
+	transform: translateX(6px);
+	border-color: rgba(216, 163, 127, 0.24);
+}
+
+.process-item strong {
+	font-size: 3rem;
+	font-weight: 500;
+	color: rgba(164, 91, 51, 0.72);
+}
+
+.quote {
+	font-size: clamp(1.9rem, 2vw, 2.35rem);
+	line-height: 1.34;
+	margin: 0;
+}
+
+.testimonial {
+	position: relative;
+}
+
+.testimonial::before {
+	content: '“';
+	position: absolute;
+	top: 18px;
+	right: 22px;
+	font-family: var(--font-display);
+	font-size: 4rem;
+	line-height: 1;
+	color: rgba(216, 163, 127, 0.12);
+}
+
+.footer-copy p {
+	max-width: 440px;
+	color: var(--soft);
+}
+
+.footer-links a,
+.footer-links span {
+	color: var(--muted);
+}
+
+.contact-item {
+	display: block;
+	padding: 22px 24px;
+	border: 1px solid var(--line);
+	border-radius: 16px;
+	background: rgba(255, 255, 255, 0.025);
+}
+
+.contact-item strong {
+	display: block;
+	margin-top: 8px;
+	font-size: 1.2rem;
+	font-weight: 500;
+	color: var(--text);
+}
+
+.contact-form form {
+	display: grid;
+	gap: 14px;
+}
+
+@media (max-width: 1100px) {
+	.nav {
+		flex-wrap: wrap;
+		justify-content: flex-start;
+	}
+}
+
+@media (max-width: 720px) {
+	.hero-card,
+	.card,
+	.project-card,
+	.testimonial,
+	.contact-form,
+	.signature-panel,
+	.float-card {
+		padding: 22px;
+		border-radius: 14px;
+	}
+
+	.process-item {
+		grid-template-columns: 1fr;
+	}
+
+	.quote {
+		font-size: 1.7rem;
+	}
+}

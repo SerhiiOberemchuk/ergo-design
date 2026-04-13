@@ -1,0 +1,32 @@
+@import '@fontsource-variable/manrope';
+@import '@fontsource/bodoni-moda/500.css';
+@import '@fontsource/bodoni-moda/700.css';
+@import '@fontsource/cormorant-garamond/400.css';
+@import '@fontsource/cormorant-garamond/500.css';
+@import '@fontsource/cormorant-garamond/600.css';
+
+:root {
+	--bg: #0b0b0c;
+	--bg-deep: #121110;
+	--panel: rgba(255, 248, 240, 0.035);
+	--panel-strong: rgba(255, 248, 240, 0.065);
+	--line: rgba(244, 232, 220, 0.18);
+	--line-soft: rgba(244, 232, 220, 0.06);
+	--text: #f7efe4;
+	--muted: #c7b7a2;
+	--soft: #998c7f;
+	--accent: #aa5930;
+	--accent-bright: #e0ac84;
+	--accent-deep: #6f3418;
+	--max: 1440px;
+	--shadow: 0 24px 56px rgba(0, 0, 0, 0.26);
+	--font-body: 'Manrope Variable', 'Segoe UI', sans-serif;
+	--font-display: 'Bodoni Moda', 'Cormorant Garamond', Georgia, serif;
+	--text-xs: 0.72rem;
+	--text-sm: 0.9rem;
+	--text-base: 1rem;
+	--text-lg: 1.1rem;
+	--text-xl: clamp(1.28rem, 1.8vw, 1.62rem);
+	--title-lg: clamp(3rem, 4vw, 5.4rem);
+	--title-xl: clamp(4.7rem, 8vw, 8.8rem);
+}

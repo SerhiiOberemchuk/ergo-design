@@ -1,0 +1,78 @@
+---
+import Footer from "@/components/Footer.astro";
+import Header from "@/components/Header.astro";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import { metrics, process } from "@/data/site";
+---
+
+<BaseLayout
+  title="Про MATTONE | Команда, підхід, досвід"
+  description="MATTONE поєднує будівництво, архітектуру та девелоперське мислення для преміальних обʼєктів під ключ."
+  path="/about"
+>
+  <Header />
+  <main class="shell">
+    <section class="page-hero">
+      <p class="eyebrow">Про нас</p>
+      <h1 class="page-title">
+        MATTONE працює на стику будівництва, архітектури та девелопменту.
+      </h1>
+      <p class="page-copy">
+        Для нас обʼєкт це не просто форма і не тільки кошторис. Це актив,
+        середовище та репутаційний жест. Саме тому ми однаково уважні до
+        естетики, процесу й комерційної логіки.
+      </p>
+    </section>
+
+    <section>
+      <div class="services-grid">
+        {
+          metrics.map((metric) => (
+            <article class="card">
+              <h3>{metric.value}</h3>
+              <p>{metric.label}</p>
+            </article>
+          ))
+        }
+      </div>
+    </section>
+
+    <section>
+      <div class="split-grid">
+        <div>
+          <p class="eyebrow">Підхід</p>
+          <h2 class="section-title">
+            Boutique-рівень уваги в масштабі серйозної реалізації.
+          </h2>
+        </div>
+        <div class="section-copy">
+          <p>
+            Нас відрізняє не тільки якість виконання. Нас відрізняє смак у
+            рішеннях і послідовність у реалізації. Ми не допускаємо випадкових
+            матеріалів, компромісних вузлів і шумної візуальної мови.
+          </p>
+          <p>
+            Кожен проєкт ми збираємо від сценарію життя або експлуатації. Саме
+            цей сценарій стає основою для архітектури, планування, інженерії та
+            фінальної атмосфери.
+          </p>
+        </div>
+      </div>
+
+      <div class="process-list">
+        {
+          process.map((step) => (
+            <article class="process-item">
+              <strong>{step.index}</strong>
+              <div>
+                <h3>{step.title}</h3>
+                <p>{step.text}</p>
+              </div>
+            </article>
+          ))
+        }
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

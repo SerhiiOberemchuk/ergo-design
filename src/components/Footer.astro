@@ -1,0 +1,34 @@
+---
+import { nav, site } from '@/data/site';
+---
+
+<footer class="footer">
+	<div class="shell footer-grid">
+		<div class="footer-copy">
+			<a class="brand" href="/">
+				<span class="brand-mark">M</span>
+				<span>
+					<strong>MATTONE</strong>
+					<small>Premium Construction</small>
+				</span>
+			</a>
+			<p>{site.description}</p>
+		</div>
+
+		<div>
+			<p class="eyebrow">Навігація</p>
+			<div class="footer-links">
+				{nav.map((item) => <a href={item.href}>{item.label}</a>)}
+			</div>
+		</div>
+
+		<div>
+			<p class="eyebrow">Контакти</p>
+			<div class="footer-links">
+				<a href={`mailto:${site.email}`}>{site.email}</a>
+				<a href="tel:+380675552020">{site.phone}</a>
+				<span>{site.address}</span>
+			</div>
+		</div>
+	</div>
+</footer>

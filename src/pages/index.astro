@@ -1,0 +1,276 @@
+---
+import Footer from '@/components/Footer.astro';
+import Header from '@/components/Header.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { metrics, process, projects, services, site, testimonials } from '@/data/site';
+---
+
+<BaseLayout
+	title="MATTONE | Преміальна будівельна компанія"
+	description="MATTONE створює приватні резиденції, клубні будинки та виразні простори під ключ. Преміальне будівництво з акцентом на архітектуру, смак і швидкість реалізації."
+	path="/"
+>
+	<Header />
+
+	<main class="home-page">
+		<section class="hero">
+			<div class="shell">
+				<div class="hero-card shine-once">
+					<div class="hero-grid">
+						<div class="hero-copy">
+							<p class="eyebrow fade-up">Private residences. Club houses. Turnkey delivery.</p>
+							<h1>
+								<span class="hero-line">Будуємо</span>
+								<span class="hero-line accent">нерухомість</span>
+								<span class="hero-line">яка не старіє морально.</span>
+							</h1>
+
+							<p class="lead fade-up delay-1">
+								{site.name} працює як boutique construction atelier: збирає архітектуру, матеріали,
+								бюджет і темп в одну дисципліновану систему. Ми не робимо “дорого на вигляд”,
+								ми створюємо обʼєкти, що тримають рівень через роки.
+							</p>
+
+							<div class="hero-actions fade-up delay-2">
+								<a class="button" href="/contacts">Запланувати консультацію</a>
+								<a class="button secondary" href="/projects">Дивитися кейси</a>
+							</div>
+
+							<div class="hero-ledger fade-up delay-3">
+								<div class="ledger-line">
+									<span>Формат роботи</span>
+									<strong>Private client service</strong>
+								</div>
+								<div class="ledger-line">
+									<span>Географія</span>
+									<strong>{site.address}</strong>
+								</div>
+								<div class="ledger-line">
+									<span>Фокус 2026</span>
+									<strong>Резиденції, клубні будинки, fit-out</strong>
+								</div>
+							</div>
+						</div>
+
+						<div class="hero-stage">
+							<div class="stage-panel stage-panel-primary fade-up delay-1">
+								<p class="small-cap">Signature brief</p>
+								<h2>Стримана архітектура, теплі матеріали, контрольована реалізація.</h2>
+								<p>
+									Камінь, патинований метал, дерево, світло і точна геометрія. Без зайвого блиску,
+									без декоративного шуму, без компромісів у виконанні.
+								</p>
+							</div>
+
+							<div class="stage-column">
+								<div class="stage-panel stage-panel-secondary fade-up delay-2">
+									<p class="small-cap">Selected volume</p>
+									<strong>8 400+</strong>
+									<span>м² реалізованих просторів преміального класу</span>
+								</div>
+
+								<div class="stage-panel stage-panel-outline fade-up delay-3">
+									<p class="small-cap">Operating principle</p>
+									<h3>Тиша в процесі. Сила в результаті.</h3>
+								</div>
+							</div>
+
+							<div class="hero-monogram" aria-hidden="true">MATTONE</div>
+						</div>
+					</div>
+
+					<div class="metrics fade-up delay-3">
+						{metrics.map((metric) => (
+							<div class="metric">
+								<strong>{metric.value}</strong>
+								<span>{metric.label}</span>
+							</div>
+						))}
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="director-cut">
+			<div class="shell">
+				<div class="director-frame">
+					<div class="director-copy">
+						<p class="eyebrow">Director’s note</p>
+						<h2 class="section-title">
+							Преміум не повинен кричати. Він має зчитуватися в пропорції, тиші та виконанні.
+						</h2>
+					</div>
+					<div class="director-text">
+						<p>
+							Справжня цінність обʼєкта не в декоративній надмірності, а в якості рішення. У тому, як
+							сидить обʼєм на ділянці, як працює природне світло, як стикуються матеріали і як спокійно
+							простір переживає час.
+						</p>
+						<p>
+							Тому MATTONE веде будівництво як дорогий продукт. Кожен етап має бути настільки ж точним,
+							як фінальний образ: архітектура, кошторис, графік, підрядники і фіналізація.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="signature-section">
+			<div class="shell">
+				<div class="split-grid">
+					<div>
+						<p class="eyebrow">Signature language</p>
+						<h2 class="section-title">
+							Естетика MATTONE тримається не на ефектах, а на масі, тактильності та контролі деталей.
+						</h2>
+					</div>
+					<p class="section-copy">
+						Ми збираємо простори з довговічних фактур і благородної стриманості. У результаті обʼєкт
+						виглядає статусно не перший квартал після здачі, а через пʼять років після реалізації.
+					</p>
+				</div>
+
+				<div class="signature-grid">
+					<article class="signature-panel vision">
+						<p class="eyebrow">Design direction</p>
+						<h3>Architectural restraint with emotional depth.</h3>
+						<p>
+							MATTONE працює на перетині приватної архітектури, boutique hospitality та
+							дисциплінованого construction management. Простір виглядає дорогим не через надлишок, а
+							через точність кожної пропорції.
+						</p>
+						<div class="button-row">
+							<a class="button secondary" href="/about">Філософія бренду</a>
+						</div>
+					</article>
+
+					<article class="signature-panel material">
+						<div class="material-chip stone">Stone logic</div>
+						<div class="material-chip metal">Patina metal</div>
+						<div class="material-chip light">Warm light</div>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section class="services-section">
+			<div class="shell">
+				<div class="section-header-tight">
+					<p class="eyebrow">Why MATTONE</p>
+					<h2 class="section-title">Ми продаємо не роботи. Ми збираємо цінність обʼєкта в єдину систему.</h2>
+					<p class="section-copy">
+						Наш підхід ближчий до luxury service і product management, ніж до типового ринку
+						генпідряду. Архітектура, інженерія, кошторис, матеріали і таймінг працюють синхронно.
+					</p>
+				</div>
+
+				<div class="services-rail">
+					{services.map((service, index) => (
+						<article class={`card service-card ${index === 1 ? 'service-card featured' : ''}`}>
+							<span class="service-index">0{index + 1}</span>
+							<h3>{service.title}</h3>
+							<p>{service.text}</p>
+						</article>
+					))}
+				</div>
+			</div>
+		</section>
+
+		<section class="method-section">
+			<div class="shell">
+				<div class="method-shell">
+					<div class="method-intro">
+						<p class="eyebrow">Method</p>
+						<h2 class="section-title">Чітка система реалізації замість хаосу на майданчику.</h2>
+						<p class="section-copy">
+							Ми ведемо будівництво як складний продукт. Сценарій життя, технічна дисципліна,
+							візуальна мова і фінансовий контроль розвиваються в одному темпі.
+						</p>
+					</div>
+
+					<div class="method-board">
+						{process.map((step) => (
+							<article class="process-item">
+								<strong>{step.index}</strong>
+								<div>
+									<h3>{step.title}</h3>
+									<p>{step.text}</p>
+								</div>
+							</article>
+						))}
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="projects-section">
+			<div class="shell">
+				<div class="projects-intro">
+					<div class="section-header-tight">
+						<p class="eyebrow">Selected projects</p>
+						<h2 class="section-title">Кейси, де преміум читається в ритмі, пропорції та матеріалі.</h2>
+					</div>
+				</div>
+
+				<div class="projects-showcase">
+					{projects.map((project, index) => (
+						<article class={`project-card project-card-${index + 1}`}>
+							<div class="project-meta">
+								<span>{project.location}</span>
+								<span>{project.year}</span>
+							</div>
+							<div>
+								<h3>{project.name}</h3>
+								<p>{project.text}</p>
+							</div>
+							<p class="small-cap project-size">{project.size}</p>
+						</article>
+					))}
+				</div>
+			</div>
+		</section>
+
+		<section class="testimonial-section">
+			<div class="shell">
+				<div class="testimonial-band">
+					<div class="testimonials-grid">
+						{testimonials.map((item, index) => (
+							<article class="testimonial fade-up" style={`animation-delay:${index * 0.14}s`}>
+								<p class="quote">“{item.quote}”</p>
+								<p class="eyebrow signature-line">{item.author}</p>
+							</article>
+						))}
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="contact-section">
+			<div class="shell">
+				<div class="hero-card contact-card">
+					<div class="contact-grid">
+						<div>
+							<p class="eyebrow">Start with a conversation</p>
+							<h2 class="section-title">Якщо вам потрібен обʼєкт із характером, почнемо з короткого брифу.</h2>
+							<p class="section-copy">
+								Ми ведемо обмежену кількість проєктів одночасно, щоб зберігати рівень уваги, смаку і
+								точності. На цьому етапі головна сторінка має продавати не послугу, а рівень MATTONE.
+							</p>
+						</div>
+
+						<div class="contact-form">
+							<form>
+								<input type="text" placeholder="Ваше імʼя" />
+								<input type="email" placeholder="Email або телефон" />
+								<textarea placeholder="Коротко опишіть проєкт"></textarea>
+								<button class="button" type="button">Надіслати запит</button>
+							</form>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<Footer />
+</BaseLayout>

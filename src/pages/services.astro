@@ -1,0 +1,42 @@
+---
+import Footer from "@/components/Footer.astro";
+import Header from "@/components/Header.astro";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import { services } from "@/data/site";
+---
+
+<BaseLayout
+  title="Послуги MATTONE | Будівництво під ключ"
+  description="Стратегія обʼєкта, архітектура, генпідряд, fit-out та технічний контроль для преміальних резиденцій і девелоперських форматів."
+  path="/services"
+>
+  <Header />
+  <main class="shell">
+    <section class="page-hero">
+      <p class="eyebrow">Послуги</p>
+      <h1 class="page-title">
+        Повний цикл реалізації для обʼєктів, де важливі смак, дисципліна і
+        ліквідність.
+      </h1>
+      <p class="page-copy">
+        MATTONE включається там, де замовнику потрібен не просто виконавець, а
+        сильний оператор усього процесу від стратегії до фіналізації.
+      </p>
+    </section>
+
+    <section>
+      <div class="services-grid">
+        {
+          services.map((service) => (
+            <article class="card">
+              <p class="eyebrow">Service</p>
+              <h3>{service.title}</h3>
+              <p>{service.text}</p>
+            </article>
+          ))
+        }
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

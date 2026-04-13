@@ -1,0 +1,45 @@
+---
+import Footer from "@/components/Footer.astro";
+import Header from "@/components/Header.astro";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import { projects } from "@/data/site";
+---
+
+<BaseLayout
+  title="Проєкти MATTONE | Резиденції та клубні будинки"
+  description="Добірка преміальних кейсів MATTONE: приватні резиденції, міські будинки та клубні девелоперські формати."
+  path="/projects"
+>
+  <Header />
+  <main class="shell">
+    <section class="page-hero">
+      <p class="eyebrow">Проєкти</p>
+      <h1 class="page-title">
+        Кейси, у яких матеріальність і точність формують статус простору.
+      </h1>
+      <p class="page-copy">
+        Проєкти MATTONE створені для замовників, які цінують стриману силу
+        архітектури і контрольований шлях до готового результату.
+      </p>
+    </section>
+
+    <section>
+      <div class="projects-grid">
+        {
+          projects.map((project) => (
+            <article class="project-card">
+              <div class="project-meta">
+                <span>{project.location}</span>
+                <span>{project.year}</span>
+              </div>
+              <h3>{project.name}</h3>
+              <p>{project.text}</p>
+              <p class="small-cap">{project.size}</p>
+            </article>
+          ))
+        }
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>
